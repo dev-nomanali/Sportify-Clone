@@ -1,0 +1,22 @@
+{
+  "name": "full-stack-spotify-clone",
+  "version": "1.0.0",
+  "description": "first go to cloudinary and and copy name,apikey,secret and put them into .env.Now go to mongodbatlas and get the url of your username and password and add remmove the <password> and add your password that is described in database and add this url into .env",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dev-NavedAli/Full-Stack-Spotify-Clone.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Dev-NavedAli/Full-Stack-Spotify-Clone/issues"
+  },
+  "homepage": "https://github.com/Dev-NavedAli/Full-Stack-Spotify-Clone#readme",
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
